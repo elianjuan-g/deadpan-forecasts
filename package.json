@@ -1,0 +1,1 @@
+{"description":"One-line deadpan weather forecast for an invented city — make.fun: Deadpan Forecasts for Cities That Do Not Exist","license":"MIT","main":"main.ts","name":"deadpan-forecasts","scripts":{"check":"node check.mjs","start":"node main.ts"},"type":"module","version":"1.0.0"}
