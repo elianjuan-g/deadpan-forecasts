@@ -46,21 +46,18 @@ image, number or detail; (4) reads like a real broadcast line; (5) uses its
 | 2 | In Halberd, drizzle requires a permit; the 9 a.m. shower was delayed until the forms were stamped, twice. (105) | 5 | 4 | 4 | 4 | 4 | 21 | 4 |
 | 5 | In Tatterwick, fog is scheduled for Tuesdays only; Wednesday's visibility was restored ahead of schedule. (105) | 4 | 3 | 3 | 4 | 4 | 18 | 5 |
 
-Candidates 1 and 2 tie at 21; Brumwick ranks ahead on vividness (5 vs 4).
-The field is saturated with snow falling upwards, sideways rain, wind
-returning borrowed objects, and fog revealing the sea moved inland — every
-candidate above uses a fresh mechanism instead: weather as public transport,
-as licensed activity, as late paperwork, as committee decision, as a weekly
-schedule.
+Candidates 1 and 2 tie at 21; Brumwick ranks ahead on vividness. The field
+is saturated with snow falling upwards, sideways rain, wind returning
+borrowed objects, and fog revealing the sea moved inland — every candidate
+above uses a fresh mechanism instead.
 
 ## How to run
 
 Requires Node 22.18+ (runs TypeScript natively).
 
 ```sh
-node main.ts        # writes the forecast to /output/entry.txt (no trailing newline)
-node check.mjs      # runs main.ts and asserts the output is exactly the forecast,
-                    # 1-160 characters, valid UTF-8, single line, no trailing newline
+node main.ts        # writes the forecast to /output/entry.txt
+node check.mjs      # asserts the output is exactly the forecast, 1-160 chars
 ```
 
 ## Shadow judge (Neon)
