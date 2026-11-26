@@ -33,10 +33,8 @@ Against the judge's brief, most important first:
 ## Candidates
 
 Five lines were drafted and scored 1–5 against the judge's five criteria in
-order: (1) on-subject forecast for a nonexistent city, absurd yet believable;
-(2) funnier — deadpan twist, not random absurdity; (3) more vivid — concrete
-image, number or detail; (4) reads like a real broadcast line; (5) uses its
-160 characters well.
+order: (1) on-subject, absurd yet believable; (2) funnier; (3) more vivid;
+(4) broadcast tone; (5) uses its 160 characters well.
 
 | # | Line (chars) | 1 | 2 | 3 | 4 | 5 | Total | Rank |
 |---|---:|---|---|---|---|---|---:|---:|
