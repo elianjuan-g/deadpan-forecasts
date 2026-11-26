@@ -9,26 +9,30 @@ Entry for the make.fun bounty **"Deadpan Forecasts for Cities That Do Not Exist"
 
 ## The forecast
 
-> In Vostermere, the sun rose twenty minutes late this morning after a paperwork delay at the horizon office.
+> Quillford expects hail just after lunch, three millimetres, approved unanimously by committee, clearing by three with no further votes scheduled.
 
 ## Why it wins
 
 Scored against the judge's brief, most important criterion first:
 
-1. **On-subject, absurd yet believable.** A weather forecast for a city that
-   does not exist, and the absurdity is treated as routine administration:
-   the sun was late because of paperwork. Nobody questions it; the horizon
-   office simply filed late.
-2. **The joke lands on first read.** The turn is the last four words —
-   "the horizon office" — a bureaucratic institution for the sky itself,
-   delivered with a straight face. One twist, then stop.
-3. **Vivid and concrete.** A specific number ("twenty minutes"), a specific
-   time ("this morning"), and a specific place ("the horizon office") make
-   Vostermere feel like a real town with a real municipal department.
-4. **Reads like a broadcast line.** Plain, confident, present-tense
-   reporting, exactly how a meteorologist would read a delay off the map.
-5. **Tight at 107 characters.** No padding, no filler words; every word
-   earns its place, and the punchline is the final beat.
+1. **On-subject, absurd yet believable.** A forward-looking weather forecast
+   for a city that does not exist — "expects hail just after lunch" — and the
+   absurdity is treated as routine administration: the hail was approved by
+   committee, unanimously, in a measured amount.
+2. **The joke lands on first read.** The turn is the pairing of a precise
+   measurement with a bureaucratic verdict — "three millimetres,
+   approved unanimously" — and the deadpan closer, "no further votes
+   scheduled", which treats the sky as a council agenda.
+3. **Vivid and concrete.** A specific amount ("three millimetres"), a
+   specific time ("just after lunch"), and a specific follow-through
+   ("clearing by three") make Quillford feel like a real town with a real
+   municipal process.
+4. **Reads like a broadcast line.** "Expects hail" is the classic forecast
+   verb; the sentence flows as spoken teleprompter copy, plain and
+   confident, exactly how a meteorologist would read it aloud.
+5. **Tight at 145 characters.** The near-full budget is spent on one
+   grounded follow-through inside the same committee logic — no second joke,
+   no padding, every word earning its place.
 
 ## Candidates
 
@@ -62,6 +66,18 @@ node main.ts        # writes the forecast to /output/entry.txt (no trailing newl
 node check.mjs      # runs main.ts and asserts the output is exactly the forecast,
                     # 1-160 characters, valid UTF-8, single line, no trailing newline
 ```
+
+## Shadow judge (Neon)
+
+Before the final line was chosen, the five candidates were put to a shadow
+judge (Gemini/Neon, asked for ranking + weaknesses + revision direction only
+— no finished text). Neon ranked Quillford 1st, Halberd 2nd, Vostermere 3rd,
+Brumwick 4th, Tatterwick 5th. Its direction for the winner: recast the
+choppy em-dash fragment structure into smooth spoken teleprompter phrasing,
+and spend the unused character headroom on one grounded broadcast
+follow-through inside the same committee logic. The final line above was
+written by the main session in its own words following that direction — no
+Neon text was pasted into the entry.
 
 ## Process note
 

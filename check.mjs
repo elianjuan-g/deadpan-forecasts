@@ -2,7 +2,7 @@ import { execFileSync } from "node:child_process";
 import { readFileSync } from "node:fs";
 
 const EXPECTED =
-  "In Vostermere, the sun rose twenty minutes late this morning after a paperwork delay at the horizon office.";
+  "Quillford expects hail just after lunch, three millimetres, approved unanimously by committee, clearing by three with no further votes scheduled.";
 
 let passed = 0;
 function assert(cond, msg) {
@@ -25,8 +25,8 @@ assert(text === EXPECTED, `output mismatch: ${JSON.stringify(text)}`);
 // 4. Length within the gate: 1-160 characters.
 assert(text.length >= 1 && text.length <= 160, `length ${text.length} outside 1-160`);
 
-// 5. Length is the expected 107 characters.
-assert(text.length === 107, `length ${text.length} != 107`);
+// 5. Length is the expected 145 characters.
+assert(text.length === 145, `length ${text.length} != 145`);
 
 // 6. Output is not only whitespace.
 assert(text.trim().length > 0, "output is only whitespace");
